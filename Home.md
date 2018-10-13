@@ -6,4 +6,4 @@ It allows to perform 2D, 2.5D and 3D DIC analysis. Several kinematic description
 
 A particular attention is paid to the link with FEA  through mesh exchange, BCs export, input file generation, VTK format export.... 
 
-You can find first steps instruction on the **Installation** page.  
+You can find first steps instruction on the [**Installation**](https://github.com/jrethore/ufreckles/wiki/Installation) page.  
