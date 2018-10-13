@@ -5,3 +5,5 @@ ufreckles is a library of matlab functions dedicated to Digital Images Correlati
 It allows to perform 2D, 2.5D and 3D DIC analysis. Several kinematic descriptions of the searched displacement field are possible. Post-processing modules like for crack analysis are also available.
 
 A particular attention is paid to the link with FEA  through mesh exchange, BCs export, input file generation, VTK format export.... 
+
+You can find first steps instruction on this page 
